@@ -4631,3 +4631,381 @@ id,timestamp,package_name,additional_data,research_experiment,experiment_group,v
 5822934,1794798204,ai.elimu.filamu,{'video_playback_position_ms': 15240},,,akili and me - letter d,4
 5822935,1794798318,ai.elimu.filamu,,,,akili and me - letter d,4
 5822936,1794798342,ai.elimu.filamu,{'video_playback_position_ms': 2030},,,akili and me - letter d,4
+5822977,1795062080,ai.elimu.filamu,,,,[test] a test video,44
+5822978,1795062100,ai.elimu.filamu,{'video_playback_position_ms': 36875},,,[test] a test video,44
+5822979,1795062214,ai.elimu.filamu,,,,akili and me - letter a,1
+5822980,1795062238,ai.elimu.filamu,{'video_playback_position_ms': 51978},,,akili and me - letter a,1
+5822981,1795062259,ai.elimu.filamu,,,,[test] a test video,44
+5822982,1795062304,ai.elimu.filamu,{'video_playback_position_ms': 4252},,,[test] a test video,44
+5822983,1795062336,ai.elimu.filamu,,,,akili and me - letter b,2
+5822984,1795062391,ai.elimu.filamu,{'video_playback_position_ms': 47230},,,akili and me - letter b,2
+5822985,1795062479,ai.elimu.filamu,,,,akili and me - letter c,3
+5822986,1795062485,ai.elimu.filamu,{'video_playback_position_ms': 31512},,,akili and me - letter c,3
+5822987,1795062539,ai.elimu.filamu,,,,akili and me - letter d,4
+5822988,1795062596,ai.elimu.filamu,{'video_playback_position_ms': 32826},,,akili and me - letter d,4
+5822989,1795062647,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5822990,1795062659,ai.elimu.filamu,{'video_playback_position_ms': 56554},,,akili and me - the rectangle song,13
+5822991,1795062744,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5822992,1795062758,ai.elimu.filamu,{'video_playback_position_ms': 42815},,,akili and me - the rectangle song,13
+5823041,1795149954,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823042,1795149968,ai.elimu.filamu,{'video_playback_position_ms': 55207},,,akili and me - the rectangle song,13
+5823043,1795150033,ai.elimu.filamu,,,,akili and me - letter b,2
+5823044,1795150049,ai.elimu.filamu,{'video_playback_position_ms': 19394},,,akili and me - letter b,2
+5823045,1795150152,ai.elimu.filamu,,,,akili and me - letter c,3
+5823046,1795150189,ai.elimu.filamu,{'video_playback_position_ms': 10630},,,akili and me - letter c,3
+5823047,1795150234,ai.elimu.filamu,,,,akili and me - letter b,2
+5823048,1795150291,ai.elimu.filamu,{'video_playback_position_ms': 12499},,,akili and me - letter b,2
+5823049,1795150318,ai.elimu.filamu,,,,akili and me - letter a,1
+5823050,1795150343,ai.elimu.filamu,{'video_playback_position_ms': 42145},,,akili and me - letter a,1
+5823051,1795150393,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823052,1795150412,ai.elimu.filamu,{'video_playback_position_ms': 24558},,,akili and me - the rectangle song,13
+5823099,1795234259,ai.elimu.filamu,,,,akili and me - letter d,4
+5823100,1795234290,ai.elimu.filamu,{'video_playback_position_ms': 24367},,,akili and me - letter d,4
+5823119,1795405323,ai.elimu.filamu,,,,akili and me - letter d,4
+5823120,1795405340,ai.elimu.filamu,{'video_playback_position_ms': 46933},,,akili and me - letter d,4
+5823121,1795405387,ai.elimu.filamu,,,,akili and me - letter d,4
+5823122,1795405426,ai.elimu.filamu,{'video_playback_position_ms': 54055},,,akili and me - letter d,4
+5823123,1795405460,ai.elimu.filamu,,,,akili and me - letter d,4
+5823124,1795405497,ai.elimu.filamu,{'video_playback_position_ms': 18422},,,akili and me - letter d,4
+5823125,1795405564,ai.elimu.filamu,,,,akili and me - letter c,3
+5823126,1795405592,ai.elimu.filamu,{'video_playback_position_ms': 41651},,,akili and me - letter c,3
+5823127,1795405690,ai.elimu.filamu,,,,akili and me - letter b,2
+5823128,1795405699,ai.elimu.filamu,{'video_playback_position_ms': 20911},,,akili and me - letter b,2
+5823129,1795405767,ai.elimu.filamu,,,,akili and me - letter c,3
+5823130,1795405796,ai.elimu.filamu,{'video_playback_position_ms': 50991},,,akili and me - letter c,3
+5823131,1795405848,ai.elimu.filamu,,,,akili and me - letter c,3
+5823132,1795405865,ai.elimu.filamu,{'video_playback_position_ms': 3280},,,akili and me - letter c,3
+5823133,1795405972,ai.elimu.filamu,,,,akili and me - letter b,2
+5823134,1795406020,ai.elimu.filamu,{'video_playback_position_ms': 20067},,,akili and me - letter b,2
+5823135,1795406133,ai.elimu.filamu,,,,akili and me - letter d,4
+5823136,1795406192,ai.elimu.filamu,{'video_playback_position_ms': 49944},,,akili and me - letter d,4
+5823137,1795406280,ai.elimu.filamu,,,,akili and me - letter a,1
+5823138,1795406337,ai.elimu.filamu,{'video_playback_position_ms': 35983},,,akili and me - letter a,1
+5823139,1795406418,ai.elimu.filamu,,,,akili and me - letter i,33
+5823140,1795406447,ai.elimu.filamu,{'video_playback_position_ms': 51095},,,akili and me - letter i,33
+5823141,1795406473,ai.elimu.filamu,,,,akili and me - letter i,33
+5823142,1795406498,ai.elimu.filamu,{'video_playback_position_ms': 49761},,,akili and me - letter i,33
+5823179,1795505220,ai.elimu.filamu,,,,akili and me - letter i,33
+5823180,1795505236,ai.elimu.filamu,{'video_playback_position_ms': 32505},,,akili and me - letter i,33
+5823181,1795505291,ai.elimu.filamu,,,,akili and me - letter a,1
+5823182,1795505311,ai.elimu.filamu,{'video_playback_position_ms': 36137},,,akili and me - letter a,1
+5823183,1795505413,ai.elimu.filamu,,,,akili and me - letter i,33
+5823184,1795505427,ai.elimu.filamu,{'video_playback_position_ms': 6395},,,akili and me - letter i,33
+5823185,1795505447,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823186,1795505487,ai.elimu.filamu,{'video_playback_position_ms': 14092},,,akili and me - the rectangle song,13
+5823187,1795505519,ai.elimu.filamu,,,,akili and me - letter i,33
+5823188,1795505529,ai.elimu.filamu,{'video_playback_position_ms': 53942},,,akili and me - letter i,33
+5823189,1795505545,ai.elimu.filamu,,,,akili and me - letter i,33
+5823190,1795505556,ai.elimu.filamu,{'video_playback_position_ms': 11557},,,akili and me - letter i,33
+5823191,1795505587,ai.elimu.filamu,,,,akili and me - letter d,4
+5823192,1795505626,ai.elimu.filamu,{'video_playback_position_ms': 56717},,,akili and me - letter d,4
+5823193,1795505697,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823194,1795505712,ai.elimu.filamu,{'video_playback_position_ms': 25174},,,akili and me - the rectangle song,13
+5823195,1795505743,ai.elimu.filamu,,,,akili and me - letter c,3
+5823196,1795505756,ai.elimu.filamu,{'video_playback_position_ms': 43813},,,akili and me - letter c,3
+5823197,1795505777,ai.elimu.filamu,,,,akili and me - letter b,2
+5823198,1795505824,ai.elimu.filamu,{'video_playback_position_ms': 55819},,,akili and me - letter b,2
+5823199,1795505878,ai.elimu.filamu,,,,[test] a test video,44
+5823200,1795505886,ai.elimu.filamu,{'video_playback_position_ms': 38840},,,[test] a test video,44
+5823201,1795505941,ai.elimu.filamu,,,,akili and me - letter a,1
+5823202,1795505963,ai.elimu.filamu,{'video_playback_position_ms': 1357},,,akili and me - letter a,1
+5823203,1795506077,ai.elimu.filamu,,,,akili and me - letter a,1
+5823204,1795506089,ai.elimu.filamu,{'video_playback_position_ms': 38179},,,akili and me - letter a,1
+5823209,1795584403,ai.elimu.filamu,,,,[test] a test video,44
+5823210,1795584446,ai.elimu.filamu,{'video_playback_position_ms': 53648},,,[test] a test video,44
+5823211,1795584510,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823212,1795584542,ai.elimu.filamu,{'video_playback_position_ms': 33517},,,akili and me - the rectangle song,13
+5823213,1795584634,ai.elimu.filamu,,,,akili and me - letter d,4
+5823214,1795584682,ai.elimu.filamu,{'video_playback_position_ms': 45697},,,akili and me - letter d,4
+5823215,1795584762,ai.elimu.filamu,,,,akili and me - letter c,3
+5823216,1795584798,ai.elimu.filamu,{'video_playback_position_ms': 37236},,,akili and me - letter c,3
+5823217,1795584890,ai.elimu.filamu,,,,akili and me - letter c,3
+5823218,1795584936,ai.elimu.filamu,{'video_playback_position_ms': 13176},,,akili and me - letter c,3
+5823219,1795584995,ai.elimu.filamu,,,,akili and me - letter c,3
+5823220,1795585043,ai.elimu.filamu,{'video_playback_position_ms': 23082},,,akili and me - letter c,3
+5823221,1795585109,ai.elimu.filamu,,,,[test] a test video,44
+5823222,1795585123,ai.elimu.filamu,{'video_playback_position_ms': 46841},,,[test] a test video,44
+5823223,1795585173,ai.elimu.filamu,,,,akili and me - letter c,3
+5823224,1795585231,ai.elimu.filamu,{'video_playback_position_ms': 52700},,,akili and me - letter c,3
+5823225,1795585300,ai.elimu.filamu,,,,akili and me - letter a,1
+5823226,1795585316,ai.elimu.filamu,{'video_playback_position_ms': 47682},,,akili and me - letter a,1
+5823227,1795585348,ai.elimu.filamu,,,,akili and me - letter c,3
+5823228,1795585385,ai.elimu.filamu,{'video_playback_position_ms': 27272},,,akili and me - letter c,3
+5823229,1795585455,ai.elimu.filamu,,,,akili and me - letter a,1
+5823230,1795585496,ai.elimu.filamu,{'video_playback_position_ms': 5022},,,akili and me - letter a,1
+5823231,1795585544,ai.elimu.filamu,,,,akili and me - letter a,1
+5823232,1795585590,ai.elimu.filamu,{'video_playback_position_ms': 11727},,,akili and me - letter a,1
+5823233,1795585677,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823234,1795585703,ai.elimu.filamu,{'video_playback_position_ms': 32897},,,akili and me - the rectangle song,13
+5823245,1795755461,ai.elimu.filamu,,,,akili and me - letter b,2
+5823246,1795755506,ai.elimu.filamu,{'video_playback_position_ms': 25523},,,akili and me - letter b,2
+5823281,1795924479,ai.elimu.filamu,,,,[test] a test video,44
+5823282,1795924520,ai.elimu.filamu,{'video_playback_position_ms': 8177},,,[test] a test video,44
+5823283,1795924620,ai.elimu.filamu,,,,akili and me - letter b,2
+5823284,1795924666,ai.elimu.filamu,{'video_playback_position_ms': 55534},,,akili and me - letter b,2
+5823285,1795924750,ai.elimu.filamu,,,,akili and me - letter b,2
+5823286,1795924806,ai.elimu.filamu,{'video_playback_position_ms': 22343},,,akili and me - letter b,2
+5823287,1795924875,ai.elimu.filamu,,,,akili and me - letter d,4
+5823288,1795924879,ai.elimu.filamu,{'video_playback_position_ms': 4001},,,akili and me - letter d,4
+5823289,1795924964,ai.elimu.filamu,,,,akili and me - letter b,2
+5823290,1795924974,ai.elimu.filamu,{'video_playback_position_ms': 15494},,,akili and me - letter b,2
+5823331,1796015318,ai.elimu.filamu,,,,akili and me - letter b,2
+5823332,1796015374,ai.elimu.filamu,{'video_playback_position_ms': 39584},,,akili and me - letter b,2
+5823333,1796015462,ai.elimu.filamu,,,,akili and me - letter i,33
+5823334,1796015471,ai.elimu.filamu,{'video_playback_position_ms': 37201},,,akili and me - letter i,33
+5823335,1796015490,ai.elimu.filamu,,,,akili and me - letter b,2
+5823336,1796015516,ai.elimu.filamu,{'video_playback_position_ms': 57300},,,akili and me - letter b,2
+5823337,1796015558,ai.elimu.filamu,,,,akili and me - letter a,1
+5823338,1796015560,ai.elimu.filamu,{'video_playback_position_ms': 31739},,,akili and me - letter a,1
+5823339,1796015652,ai.elimu.filamu,,,,akili and me - letter d,4
+5823340,1796015698,ai.elimu.filamu,{'video_playback_position_ms': 15666},,,akili and me - letter d,4
+5823341,1796015772,ai.elimu.filamu,,,,akili and me - letter b,2
+5823342,1796015802,ai.elimu.filamu,{'video_playback_position_ms': 5239},,,akili and me - letter b,2
+5823343,1796015915,ai.elimu.filamu,,,,akili and me - letter a,1
+5823344,1796015969,ai.elimu.filamu,{'video_playback_position_ms': 3200},,,akili and me - letter a,1
+5823345,1796016000,ai.elimu.filamu,,,,akili and me - letter c,3
+5823346,1796016008,ai.elimu.filamu,{'video_playback_position_ms': 39557},,,akili and me - letter c,3
+5823347,1796016024,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823348,1796016031,ai.elimu.filamu,{'video_playback_position_ms': 27125},,,akili and me - the rectangle song,13
+5823349,1796016056,ai.elimu.filamu,,,,akili and me - letter b,2
+5823350,1796016105,ai.elimu.filamu,{'video_playback_position_ms': 20649},,,akili and me - letter b,2
+5823413,1796225654,ai.elimu.filamu,,,,akili and me - letter c,3
+5823414,1796225661,ai.elimu.filamu,{'video_playback_position_ms': 21756},,,akili and me - letter c,3
+5823415,1796225749,ai.elimu.filamu,,,,akili and me - letter b,2
+5823416,1796225791,ai.elimu.filamu,{'video_playback_position_ms': 25005},,,akili and me - letter b,2
+5823417,1796225830,ai.elimu.filamu,,,,akili and me - letter i,33
+5823418,1796225857,ai.elimu.filamu,{'video_playback_position_ms': 41032},,,akili and me - letter i,33
+5823447,1796235439,ai.elimu.filamu,,,,akili and me - letter c,3
+5823448,1796235485,ai.elimu.filamu,{'video_playback_position_ms': 11226},,,akili and me - letter c,3
+5823449,1796235597,ai.elimu.filamu,,,,akili and me - letter a,1
+5823450,1796235620,ai.elimu.filamu,{'video_playback_position_ms': 21063},,,akili and me - letter a,1
+5823451,1796235642,ai.elimu.filamu,,,,akili and me - letter c,3
+5823452,1796235693,ai.elimu.filamu,{'video_playback_position_ms': 14228},,,akili and me - letter c,3
+5823453,1796235733,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823454,1796235774,ai.elimu.filamu,{'video_playback_position_ms': 1192},,,akili and me - the rectangle song,13
+5823455,1796235872,ai.elimu.filamu,,,,akili and me - letter c,3
+5823456,1796235924,ai.elimu.filamu,{'video_playback_position_ms': 53164},,,akili and me - letter c,3
+5823457,1796236025,ai.elimu.filamu,,,,[test] a test video,44
+5823458,1796236051,ai.elimu.filamu,{'video_playback_position_ms': 46476},,,[test] a test video,44
+5823459,1796236092,ai.elimu.filamu,,,,akili and me - letter a,1
+5823460,1796236127,ai.elimu.filamu,{'video_playback_position_ms': 13097},,,akili and me - letter a,1
+5823461,1796236202,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823462,1796236211,ai.elimu.filamu,{'video_playback_position_ms': 53667},,,akili and me - the rectangle song,13
+5823463,1796236298,ai.elimu.filamu,,,,akili and me - letter d,4
+5823464,1796236349,ai.elimu.filamu,{'video_playback_position_ms': 9024},,,akili and me - letter d,4
+5823465,1796236391,ai.elimu.filamu,,,,akili and me - letter d,4
+5823466,1796236418,ai.elimu.filamu,{'video_playback_position_ms': 28846},,,akili and me - letter d,4
+5823467,1796236461,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823468,1796236501,ai.elimu.filamu,{'video_playback_position_ms': 56510},,,akili and me - the rectangle song,13
+5823469,1796236558,ai.elimu.filamu,,,,akili and me - letter b,2
+5823470,1796236578,ai.elimu.filamu,{'video_playback_position_ms': 59981},,,akili and me - letter b,2
+5823471,1796236630,ai.elimu.filamu,,,,akili and me - letter a,1
+5823472,1796236688,ai.elimu.filamu,{'video_playback_position_ms': 31948},,,akili and me - letter a,1
+5823473,1796236728,ai.elimu.filamu,,,,akili and me - letter c,3
+5823474,1796236740,ai.elimu.filamu,{'video_playback_position_ms': 14610},,,akili and me - letter c,3
+5823475,1796335422,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823476,1796335471,ai.elimu.filamu,{'video_playback_position_ms': 1346},,,akili and me - the rectangle song,13
+5823477,1796335585,ai.elimu.filamu,,,,[test] a test video,44
+5823478,1796335598,ai.elimu.filamu,{'video_playback_position_ms': 52219},,,[test] a test video,44
+5823479,1796335711,ai.elimu.filamu,,,,akili and me - letter b,2
+5823480,1796335736,ai.elimu.filamu,{'video_playback_position_ms': 39693},,,akili and me - letter b,2
+5823481,1796335812,ai.elimu.filamu,,,,akili and me - letter b,2
+5823482,1796335839,ai.elimu.filamu,{'video_playback_position_ms': 48730},,,akili and me - letter b,2
+5823483,1796335907,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823484,1796335939,ai.elimu.filamu,{'video_playback_position_ms': 6001},,,akili and me - the rectangle song,13
+5823485,1796335994,ai.elimu.filamu,,,,akili and me - letter b,2
+5823486,1796336032,ai.elimu.filamu,{'video_playback_position_ms': 57663},,,akili and me - letter b,2
+5823487,1796336122,ai.elimu.filamu,,,,akili and me - letter c,3
+5823488,1796336153,ai.elimu.filamu,{'video_playback_position_ms': 22907},,,akili and me - letter c,3
+5823489,1796336222,ai.elimu.filamu,,,,akili and me - letter i,33
+5823490,1796336265,ai.elimu.filamu,{'video_playback_position_ms': 33627},,,akili and me - letter i,33
+5823491,1796336287,ai.elimu.filamu,,,,akili and me - letter d,4
+5823492,1796336341,ai.elimu.filamu,{'video_playback_position_ms': 49136},,,akili and me - letter d,4
+5823493,1796336399,ai.elimu.filamu,,,,akili and me - letter b,2
+5823494,1796336419,ai.elimu.filamu,{'video_playback_position_ms': 13361},,,akili and me - letter b,2
+5823495,1796336526,ai.elimu.filamu,,,,akili and me - letter c,3
+5823496,1796336550,ai.elimu.filamu,{'video_playback_position_ms': 1867},,,akili and me - letter c,3
+5823497,1796336581,ai.elimu.filamu,,,,[test] a test video,44
+5823498,1796336628,ai.elimu.filamu,{'video_playback_position_ms': 21083},,,[test] a test video,44
+5823499,1796336705,ai.elimu.filamu,,,,akili and me - letter c,3
+5823500,1796336750,ai.elimu.filamu,{'video_playback_position_ms': 54606},,,akili and me - letter c,3
+5823501,1796336768,ai.elimu.filamu,,,,akili and me - letter c,3
+5823502,1796336807,ai.elimu.filamu,{'video_playback_position_ms': 8345},,,akili and me - letter c,3
+5823503,1796336922,ai.elimu.filamu,,,,[test] a test video,44
+5823504,1796336957,ai.elimu.filamu,{'video_playback_position_ms': 31442},,,[test] a test video,44
+5823505,1796337044,ai.elimu.filamu,,,,akili and me - letter i,33
+5823506,1796337095,ai.elimu.filamu,{'video_playback_position_ms': 6163},,,akili and me - letter i,33
+5823507,1796384071,ai.elimu.filamu,,,,[test] a test video,44
+5823508,1796384107,ai.elimu.filamu,{'video_playback_position_ms': 41442},,,[test] a test video,44
+5823509,1796384167,ai.elimu.filamu,,,,akili and me - letter d,4
+5823510,1796384210,ai.elimu.filamu,{'video_playback_position_ms': 22538},,,akili and me - letter d,4
+5823511,1796384255,ai.elimu.filamu,,,,akili and me - letter a,1
+5823512,1796384301,ai.elimu.filamu,{'video_playback_position_ms': 59945},,,akili and me - letter a,1
+5823513,1796384340,ai.elimu.filamu,,,,akili and me - letter c,3
+5823514,1796384378,ai.elimu.filamu,{'video_playback_position_ms': 7064},,,akili and me - letter c,3
+5823515,1796384477,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823516,1796384536,ai.elimu.filamu,{'video_playback_position_ms': 41522},,,akili and me - the rectangle song,13
+5823517,1796384581,ai.elimu.filamu,,,,akili and me - letter c,3
+5823518,1796384598,ai.elimu.filamu,{'video_playback_position_ms': 34256},,,akili and me - letter c,3
+5823519,1796384630,ai.elimu.filamu,,,,[test] a test video,44
+5823520,1796384645,ai.elimu.filamu,{'video_playback_position_ms': 8889},,,[test] a test video,44
+5823563,1796439718,ai.elimu.filamu,,,,akili and me - letter d,4
+5823564,1796439751,ai.elimu.filamu,{'video_playback_position_ms': 50763},,,akili and me - letter d,4
+5823565,1796439860,ai.elimu.filamu,,,,akili and me - letter i,33
+5823566,1796439874,ai.elimu.filamu,{'video_playback_position_ms': 4029},,,akili and me - letter i,33
+5823567,1796439898,ai.elimu.filamu,,,,akili and me - letter a,1
+5823568,1796439941,ai.elimu.filamu,{'video_playback_position_ms': 29986},,,akili and me - letter a,1
+5823569,1796440051,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823570,1796440105,ai.elimu.filamu,{'video_playback_position_ms': 46611},,,akili and me - the rectangle song,13
+5823571,1796440150,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823572,1796440181,ai.elimu.filamu,{'video_playback_position_ms': 1697},,,akili and me - the rectangle song,13
+5823573,1796440237,ai.elimu.filamu,,,,akili and me - letter b,2
+5823574,1796440288,ai.elimu.filamu,{'video_playback_position_ms': 41974},,,akili and me - letter b,2
+5823575,1796440394,ai.elimu.filamu,,,,[test] a test video,44
+5823576,1796440447,ai.elimu.filamu,{'video_playback_position_ms': 30923},,,[test] a test video,44
+5823577,1796440533,ai.elimu.filamu,,,,[test] a test video,44
+5823578,1796440569,ai.elimu.filamu,{'video_playback_position_ms': 34448},,,[test] a test video,44
+5823579,1796440614,ai.elimu.filamu,,,,[test] a test video,44
+5823580,1796440655,ai.elimu.filamu,{'video_playback_position_ms': 40459},,,[test] a test video,44
+5823581,1796440687,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823582,1796440710,ai.elimu.filamu,{'video_playback_position_ms': 56043},,,akili and me - the rectangle song,13
+5823583,1796440822,ai.elimu.filamu,,,,akili and me - letter a,1
+5823584,1796440825,ai.elimu.filamu,{'video_playback_position_ms': 53565},,,akili and me - letter a,1
+5823585,1796440937,ai.elimu.filamu,,,,akili and me - letter a,1
+5823586,1796440975,ai.elimu.filamu,{'video_playback_position_ms': 4988},,,akili and me - letter a,1
+5823587,1796440998,ai.elimu.filamu,,,,akili and me - letter c,3
+5823588,1796441049,ai.elimu.filamu,{'video_playback_position_ms': 50347},,,akili and me - letter c,3
+5823589,1796441155,ai.elimu.filamu,,,,akili and me - letter c,3
+5823590,1796441176,ai.elimu.filamu,{'video_playback_position_ms': 33270},,,akili and me - letter c,3
+5823591,1796441198,ai.elimu.filamu,,,,akili and me - letter c,3
+5823592,1796441206,ai.elimu.filamu,{'video_playback_position_ms': 9378},,,akili and me - letter c,3
+5823593,1796441322,ai.elimu.filamu,,,,akili and me - letter a,1
+5823594,1796441329,ai.elimu.filamu,{'video_playback_position_ms': 13278},,,akili and me - letter a,1
+5823595,1796441438,ai.elimu.filamu,,,,akili and me - letter b,2
+5823596,1796441481,ai.elimu.filamu,{'video_playback_position_ms': 32502},,,akili and me - letter b,2
+5823597,1796441516,ai.elimu.filamu,,,,akili and me - letter b,2
+5823598,1796441534,ai.elimu.filamu,{'video_playback_position_ms': 23725},,,akili and me - letter b,2
+5823599,1796441619,ai.elimu.filamu,,,,akili and me - letter c,3
+5823600,1796441672,ai.elimu.filamu,{'video_playback_position_ms': 39372},,,akili and me - letter c,3
+5823641,1796530307,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823642,1796530335,ai.elimu.filamu,{'video_playback_position_ms': 44854},,,akili and me - the rectangle song,13
+5823643,1796530382,ai.elimu.filamu,,,,akili and me - letter d,4
+5823644,1796530400,ai.elimu.filamu,{'video_playback_position_ms': 11240},,,akili and me - letter d,4
+5823645,1796530512,ai.elimu.filamu,,,,akili and me - letter d,4
+5823646,1796530538,ai.elimu.filamu,{'video_playback_position_ms': 7904},,,akili and me - letter d,4
+5823647,1796530591,ai.elimu.filamu,,,,akili and me - letter b,2
+5823648,1796530596,ai.elimu.filamu,{'video_playback_position_ms': 44973},,,akili and me - letter b,2
+5823681,1796618760,ai.elimu.filamu,,,,[test] a test video,44
+5823682,1796618765,ai.elimu.filamu,{'video_playback_position_ms': 29072},,,[test] a test video,44
+5823683,1796618805,ai.elimu.filamu,,,,akili and me - letter a,1
+5823684,1796618827,ai.elimu.filamu,{'video_playback_position_ms': 22547},,,akili and me - letter a,1
+5823685,1796618843,ai.elimu.filamu,,,,akili and me - letter c,3
+5823686,1796618860,ai.elimu.filamu,{'video_playback_position_ms': 19203},,,akili and me - letter c,3
+5823687,1796618939,ai.elimu.filamu,,,,akili and me - letter c,3
+5823688,1796618965,ai.elimu.filamu,{'video_playback_position_ms': 6614},,,akili and me - letter c,3
+5823689,1796619016,ai.elimu.filamu,,,,akili and me - letter i,33
+5823690,1796619052,ai.elimu.filamu,{'video_playback_position_ms': 58788},,,akili and me - letter i,33
+5823691,1796619095,ai.elimu.filamu,,,,[test] a test video,44
+5823692,1796619112,ai.elimu.filamu,{'video_playback_position_ms': 33148},,,[test] a test video,44
+5823693,1796619192,ai.elimu.filamu,,,,akili and me - letter a,1
+5823694,1796619205,ai.elimu.filamu,{'video_playback_position_ms': 11296},,,akili and me - letter a,1
+5823695,1796619271,ai.elimu.filamu,,,,[test] a test video,44
+5823696,1796619324,ai.elimu.filamu,{'video_playback_position_ms': 45551},,,[test] a test video,44
+5823697,1796619423,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823698,1796619469,ai.elimu.filamu,{'video_playback_position_ms': 59067},,,akili and me - the rectangle song,13
+5823699,1796619499,ai.elimu.filamu,,,,akili and me - letter c,3
+5823700,1796619526,ai.elimu.filamu,{'video_playback_position_ms': 15599},,,akili and me - letter c,3
+5823701,1796619606,ai.elimu.filamu,,,,[test] a test video,44
+5823702,1796619642,ai.elimu.filamu,{'video_playback_position_ms': 28371},,,[test] a test video,44
+5823703,1796619718,ai.elimu.filamu,,,,akili and me - letter d,4
+5823704,1796619743,ai.elimu.filamu,{'video_playback_position_ms': 10618},,,akili and me - letter d,4
+5823705,1796619835,ai.elimu.filamu,,,,akili and me - letter c,3
+5823706,1796619873,ai.elimu.filamu,{'video_playback_position_ms': 19931},,,akili and me - letter c,3
+5823779,1796803388,ai.elimu.filamu,,,,[test] a test video,44
+5823780,1796803441,ai.elimu.filamu,{'video_playback_position_ms': 15316},,,[test] a test video,44
+5823781,1796803549,ai.elimu.filamu,,,,[test] a test video,44
+5823782,1796803591,ai.elimu.filamu,{'video_playback_position_ms': 16765},,,[test] a test video,44
+5823783,1796803695,ai.elimu.filamu,,,,akili and me - letter b,2
+5823784,1796803738,ai.elimu.filamu,{'video_playback_position_ms': 21378},,,akili and me - letter b,2
+5823785,1796803818,ai.elimu.filamu,,,,akili and me - letter i,33
+5823786,1796803867,ai.elimu.filamu,{'video_playback_position_ms': 59828},,,akili and me - letter i,33
+5823787,1796803897,ai.elimu.filamu,,,,akili and me - letter a,1
+5823788,1796803902,ai.elimu.filamu,{'video_playback_position_ms': 45205},,,akili and me - letter a,1
+5823789,1796804014,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823790,1796804039,ai.elimu.filamu,{'video_playback_position_ms': 53636},,,akili and me - the rectangle song,13
+5823791,1796804154,ai.elimu.filamu,,,,akili and me - letter c,3
+5823792,1796804176,ai.elimu.filamu,{'video_playback_position_ms': 7774},,,akili and me - letter c,3
+5823793,1796804270,ai.elimu.filamu,,,,[test] a test video,44
+5823794,1796804322,ai.elimu.filamu,{'video_playback_position_ms': 47454},,,[test] a test video,44
+5823795,1796804398,ai.elimu.filamu,,,,akili and me - letter c,3
+5823796,1796804455,ai.elimu.filamu,{'video_playback_position_ms': 48800},,,akili and me - letter c,3
+5823797,1796804525,ai.elimu.filamu,,,,akili and me - letter c,3
+5823798,1796804567,ai.elimu.filamu,{'video_playback_position_ms': 48485},,,akili and me - letter c,3
+5823799,1796804650,ai.elimu.filamu,,,,akili and me - letter d,4
+5823800,1796804696,ai.elimu.filamu,{'video_playback_position_ms': 19575},,,akili and me - letter d,4
+5823801,1796804810,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823802,1796804864,ai.elimu.filamu,{'video_playback_position_ms': 30459},,,akili and me - the rectangle song,13
+5823803,1796901568,ai.elimu.filamu,,,,akili and me - letter c,3
+5823804,1796901583,ai.elimu.filamu,{'video_playback_position_ms': 4996},,,akili and me - letter c,3
+5823805,1796901679,ai.elimu.filamu,,,,akili and me - letter i,33
+5823806,1796901698,ai.elimu.filamu,{'video_playback_position_ms': 38040},,,akili and me - letter i,33
+5823807,1796901791,ai.elimu.filamu,,,,akili and me - letter b,2
+5823808,1796901821,ai.elimu.filamu,{'video_playback_position_ms': 29204},,,akili and me - letter b,2
+5823809,1796901905,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823810,1796901953,ai.elimu.filamu,{'video_playback_position_ms': 55791},,,akili and me - the rectangle song,13
+5823811,1796902026,ai.elimu.filamu,,,,akili and me - letter i,33
+5823812,1796902048,ai.elimu.filamu,{'video_playback_position_ms': 37042},,,akili and me - letter i,33
+5823813,1796902076,ai.elimu.filamu,,,,akili and me - letter a,1
+5823814,1796902104,ai.elimu.filamu,{'video_playback_position_ms': 57443},,,akili and me - letter a,1
+5823815,1796902133,ai.elimu.filamu,,,,[test] a test video,44
+5823816,1796902172,ai.elimu.filamu,{'video_playback_position_ms': 27704},,,[test] a test video,44
+5823817,1796902227,ai.elimu.filamu,,,,akili and me - letter i,33
+5823818,1796902281,ai.elimu.filamu,{'video_playback_position_ms': 39154},,,akili and me - letter i,33
+5823819,1796902313,ai.elimu.filamu,,,,akili and me - letter b,2
+5823820,1796902365,ai.elimu.filamu,{'video_playback_position_ms': 46752},,,akili and me - letter b,2
+5823821,1796902461,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823822,1796902497,ai.elimu.filamu,{'video_playback_position_ms': 7687},,,akili and me - the rectangle song,13
+5823892,1796993501,ai.elimu.filamu,,,,akili and me - letter b,2
+5823893,1796993558,ai.elimu.filamu,{'video_playback_position_ms': 36761},,,akili and me - letter b,2
+5823894,1796993638,ai.elimu.filamu,,,,akili and me - letter b,2
+5823895,1796993646,ai.elimu.filamu,{'video_playback_position_ms': 44499},,,akili and me - letter b,2
+5823896,1796993766,ai.elimu.filamu,,,,akili and me - letter i,33
+5823897,1796993796,ai.elimu.filamu,{'video_playback_position_ms': 33793},,,akili and me - letter i,33
+5823898,1796993896,ai.elimu.filamu,,,,akili and me - letter b,2
+5823899,1796993903,ai.elimu.filamu,{'video_playback_position_ms': 54266},,,akili and me - letter b,2
+5823900,1796993932,ai.elimu.filamu,,,,akili and me - letter c,3
+5823901,1796993977,ai.elimu.filamu,{'video_playback_position_ms': 40127},,,akili and me - letter c,3
+5823902,1796994072,ai.elimu.filamu,,,,akili and me - letter d,4
+5823903,1796994103,ai.elimu.filamu,{'video_playback_position_ms': 13452},,,akili and me - letter d,4
+5823904,1796994128,ai.elimu.filamu,,,,akili and me - letter a,1
+5823905,1796994142,ai.elimu.filamu,{'video_playback_position_ms': 33095},,,akili and me - letter a,1
+5823906,1796994196,ai.elimu.filamu,,,,akili and me - letter c,3
+5823907,1796994254,ai.elimu.filamu,{'video_playback_position_ms': 5006},,,akili and me - letter c,3
+5823908,1796994357,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823909,1796994413,ai.elimu.filamu,{'video_playback_position_ms': 28785},,,akili and me - the rectangle song,13
+5823910,1796994460,ai.elimu.filamu,,,,akili and me - letter a,1
+5823911,1796994463,ai.elimu.filamu,{'video_playback_position_ms': 58335},,,akili and me - letter a,1
+5823912,1796994478,ai.elimu.filamu,,,,[test] a test video,44
+5823913,1796994535,ai.elimu.filamu,{'video_playback_position_ms': 32560},,,[test] a test video,44
+5823914,1796994606,ai.elimu.filamu,,,,akili and me - letter a,1
+5823915,1796994662,ai.elimu.filamu,{'video_playback_position_ms': 35525},,,akili and me - letter a,1
+5823916,1796994779,ai.elimu.filamu,,,,akili and me - letter c,3
+5823917,1796994786,ai.elimu.filamu,{'video_playback_position_ms': 38793},,,akili and me - letter c,3
+5823918,1796994870,ai.elimu.filamu,,,,[test] a test video,44
+5823919,1796994908,ai.elimu.filamu,{'video_playback_position_ms': 23397},,,[test] a test video,44
+5823920,1796994973,ai.elimu.filamu,,,,akili and me - letter b,2
+5823921,1796994995,ai.elimu.filamu,{'video_playback_position_ms': 12866},,,akili and me - letter b,2
+5823922,1796995033,ai.elimu.filamu,,,,akili and me - letter d,4
+5823923,1796995056,ai.elimu.filamu,{'video_playback_position_ms': 26810},,,akili and me - letter d,4
+5823970,1797072127,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823971,1797072158,ai.elimu.filamu,{'video_playback_position_ms': 16944},,,akili and me - the rectangle song,13
+5823972,1797072249,ai.elimu.filamu,,,,akili and me - letter a,1
+5823973,1797072262,ai.elimu.filamu,{'video_playback_position_ms': 50481},,,akili and me - letter a,1
+5823974,1797072310,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823975,1797072353,ai.elimu.filamu,{'video_playback_position_ms': 2858},,,akili and me - the rectangle song,13
+5823976,1797072473,ai.elimu.filamu,,,,akili and me - letter a,1
+5823977,1797072496,ai.elimu.filamu,{'video_playback_position_ms': 20322},,,akili and me - letter a,1
+5823978,1797072548,ai.elimu.filamu,,,,akili and me - letter d,4
+5823979,1797072607,ai.elimu.filamu,{'video_playback_position_ms': 54174},,,akili and me - letter d,4
+5823980,1797072656,ai.elimu.filamu,,,,akili and me - the rectangle song,13
+5823981,1797072693,ai.elimu.filamu,{'video_playback_position_ms': 3694},,,akili and me - the rectangle song,13

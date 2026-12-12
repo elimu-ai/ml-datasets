@@ -1,2 +1,14 @@
 id,timestamp,package_name,additional_data,research_experiment,experiment_group,storybook_title,storybook_id
 43944,1794736239,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,अद्भुत कीड़े,37
+43968,1795416255,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,अम्मा जब स्कूल गयीं,136
+43969,1795416269,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,अम्मा जब स्कूल गयीं,136
+43970,1795416352,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,अम्मा जब स्कूल गयीं,136
+43971,1795416432,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,"आज, मैं हूँ...",29
+43978,1795441445,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,आनंद,63
+43979,1796046508,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,हाथी भाई,31
+43980,1796046637,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[29, 44, 7, 25]""}",0,1,हाथी भाई,31
+43981,1796046648,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,हमारे मित्र कौन है?,38
+43982,1796046679,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[1, 6, 7, 3, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1]""}",0,1,हमारे मित्र कौन है?,38
+43983,1796046704,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,अरे...नहीं!,59
+43984,1796046710,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,"आओ, बीज बटोरें!",25
+43985,1796046717,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,1,"ऊँट चला, भई! ऊँट चला",117

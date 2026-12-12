@@ -32,22 +32,6 @@ for language in languages:
 
         os.makedirs(f'lang-{language}/student-id-{student.id}', exist_ok=True)
 
-        literacy_assessment_events_csv_url = f'http://{language.lower()}.elimu.ai/analytics/students/{student.id}/literacy-assessment-events.csv'
-        print(f'literacy_assessment_events_csv_url: {literacy_assessment_events_csv_url}')
-        literacy_assessment_events_dataframe = pandas.read_csv(literacy_assessment_events_csv_url)
-        print(f'literacy_assessment_events_dataframe: \n{literacy_assessment_events_dataframe}')
-        literacy_assessment_events_file_path = f'lang-{language}/student-id-{student.id}/literacy-assessment-events.csv'
-        print(f'literacy_assessment_events_file_path: {literacy_assessment_events_file_path}')
-        literacy_assessment_events_dataframe.to_csv(literacy_assessment_events_file_path, index=False)
-
-        numeracy_assessment_events_csv_url = f'http://{language.lower()}.elimu.ai/analytics/students/{student.id}/numeracy-assessment-events.csv'
-        print(f'numeracy_assessment_events_csv_url: {numeracy_assessment_events_csv_url}')
-        numeracy_assessment_events_dataframe = pandas.read_csv(numeracy_assessment_events_csv_url)
-        print(f'numeracy_assessment_events_dataframe: \n{numeracy_assessment_events_dataframe}')
-        numeracy_assessment_events_file_path = f'lang-{language}/student-id-{student.id}/numeracy-assessment-events.csv'
-        print(f'numeracy_assessment_events_file_path: {numeracy_assessment_events_file_path}')
-        numeracy_assessment_events_dataframe.to_csv(numeracy_assessment_events_file_path, index=False)
-        
         letter_sound_learning_events_csv_url = f'http://{language.lower()}.elimu.ai/analytics/students/{student.id}/letter-sound-learning-events.csv'
         print(f'letter_sound_learning_events_csv_url: {letter_sound_learning_events_csv_url}')
         letter_sound_learning_events_dataframe = pandas.read_csv(letter_sound_learning_events_csv_url)

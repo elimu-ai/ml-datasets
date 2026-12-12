@@ -43,3 +43,8 @@ id,timestamp,package_name,additional_data,research_experiment,experiment_group,w
 44782,1771692191,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,his,708
 44783,1771692192,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,father,104
 44784,1771692194,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,one,2
+44822,1794760363,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,stars,707
+44823,1794760369,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,star,710
+44824,1794760371,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,and,22
+44825,1794760380,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,stars,707
+44827,1796955749,ai.elimu.vitabu.debug,"{""eventType"":""WORD_PRESSED""}",0,1,stars,707
