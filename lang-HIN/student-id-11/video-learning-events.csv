@@ -1,1 +1,7 @@
 id,timestamp,package_name,additional_data,research_experiment,experiment_group,video_title,video_id
+488640,1796034098,ai.elimu.filamu,"{""eventType"":""VIDEO_OPENED""}",0,1,चिड़िया,1
+488641,1796034122,ai.elimu.filamu,"{""eventType"":""VIDEO_CLOSED_BEFORE_COMPLETION"",""video_playback_position_ms"":23646}",0,1,चिड़िया,1
+489289,1796914237,ai.elimu.filamu,"{""eventType"":""VIDEO_OPENED""}",0,1,चिड़िया,1
+489290,1796914241,ai.elimu.filamu,"{""eventType"":""VIDEO_CLOSED_BEFORE_COMPLETION"",""video_playback_position_ms"":3681}",0,1,चिड़िया,1
+489291,1796914244,ai.elimu.filamu,"{""eventType"":""VIDEO_CLOSED_BEFORE_COMPLETION"",""video_playback_position_ms"":1612}",0,1,चिड़िया,1
+489292,1796914246,ai.elimu.filamu,"{""eventType"":""VIDEO_CLOSED_BEFORE_COMPLETION"",""video_playback_position_ms"":1259}",0,1,चिड़िया,1

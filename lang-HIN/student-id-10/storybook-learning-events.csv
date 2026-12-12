@@ -8,3 +8,34 @@ id,timestamp,package_name,additional_data,research_experiment,experiment_group,s
 43950,1794813540,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,अद्भुत कीड़े,37
 43951,1794813606,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[5, 5, 6, 5, 5, 6, 5, 5, 5, 5, 1]""}",0,0,अद्भुत कीड़े,37
 43952,1794813611,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,"अभी नहीं, अभी नहीं!",1
+43953,1794884674,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,अम्मा जब स्कूल गयीं,136
+43954,1794913197,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,"अरे, यह सब कौन खा गया?",36
+43955,1794914193,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[0, 2, 8, 102, 28]""}",0,0,"अरे, यह सब कौन खा गया?",36
+43956,1794914521,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,"आज, मैं हूँ...",29
+43957,1794915632,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[92, 21, 39, 11, 8, 38, 9, 120, 72, 415, 42]""}",0,0,"आज, मैं हूँ...",29
+43958,1794915694,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आनंद,63
+43959,1794915759,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[1, 2, 2, 9, 2, 2, 3, 3, 3, 2, 9, 2, 7, 1, 1]""}",0,0,आनंद,63
+43960,1794998173,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आनंद,63
+43961,1794998459,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[1, 7, 8, 21, 7, 19, 76, 10, 15, 9, 10, 16, 12, 1, 1]""}",0,0,आनंद,63
+43962,1795000893,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आलू-मालू-कालू,2
+43963,1795000908,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आलू-मालू-कालू,2
+43964,1795001104,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[13, 10, 11, 80, 22, 45, 11]""}",0,0,आलू-मालू-कालू,2
+43965,1795172332,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आलू-मालू-कालू,2
+43966,1795172453,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[20, 13, 19, 16, 10, 10, 25]""}",0,0,आलू-मालू-कालू,2
+43967,1795172556,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,एक था मोटा राजा,6
+43972,1795421261,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,"आज, मैं हूँ...",29
+43973,1795422242,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आनंद,63
+43974,1795422494,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[0, 6, 20, 30, 47, 8, 29, 54, 8, 6, 18, 4, 10, 1, 0]""}",0,0,आनंद,63
+43975,1795422500,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आनंद,63
+43976,1795422505,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,आलू-मालू-कालू,2
+43977,1795422680,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[21, 14, 16, 27, 20, 53, 13]""}",0,0,आलू-मालू-कालू,2
+43986,1796274688,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,क्यों भई क्यों?,89
+43987,1796274694,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]""}",0,0,क्यों भई क्यों?,89
+43988,1796274703,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,हाथी भाई,31
+43989,1796274707,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[1, 0, 0, 0]""}",0,0,हाथी भाई,31
+43990,1796274724,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,गौरैया और अमरूद,130
+43991,1796274736,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]""}",0,0,गौरैया और अमरूद,130
+43992,1796824217,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,अद्भुत कीड़े,37
+43993,1796824224,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,अद्भुत कीड़े,37
+43994,1797067454,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_OPENED""}",0,0,"अरे, यह सब कौन खा गया?",36
+43995,1797067468,ai.elimu.vitabu,"{""eventType"":""STORYBOOK_COMPLETED"",""seconds_spent_per_chapter"":""[6, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]""}",0,0,"अरे, यह सब कौन खा गया?",36
